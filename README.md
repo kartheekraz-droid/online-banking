@@ -34,4 +34,3 @@ To try a transfer, sign in as Priya to copy an account number, then send money f
 - `frontend/src/styles.css`: colours are at the top
 
 Data is saved in `backend/bank.db`. Stop the server and delete that file to start fresh.
-# online-banking
